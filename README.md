@@ -1,13 +1,13 @@
 # **Aman Aslam**
 
-**Applied Scientist** (SEO & AI Systems) | **Research Scholar** | **Information Security Professional** | **Full-Stack Software Developer** | **GRC Consultant** (AI + Security) | **CAISR Certified** (AI Security & Risk) | Developer of **AFIS-Lite** | Founder & Head of R&D at, [EMSPakistan IT (PRIVATE) LIMITED](https://emspakistan.com)  
+**Applied Scientist** (SEO & AI Systems) | **Research Scholar** | **Information Security Professional** | **Certified Peer Reviewer** | **Full-Stack Software Developer** | **GRC Consultant** (AI + Security) | **CAISR Certified** (AI Security & Risk) | Developer of **AFIS-Lite** | Founder & Head of R&D at, [EMSPakistan IT (PRIVATE) LIMITED](https://emspakistan.com)  
 💻 Cloud-based Multinational IT Company | Building AI-integrated software, driving SEO growth through our own Instant Ranking Framework, and delivering ISO 27001–based Information Security, GRC, and AI Security solutions.
 
 ---
 
 👤 **About Aman Aslam**
 
-Aman Aslam is an Applied Scientist (SEO & AI Systems), Research Scholar, Information Security Professional and Full-Stack Software Developer who designs and builds secure, production-ready software—including AFIS-Lite—for organizations that need more than off-the-shelf products, develops generative AI models and integrates them into clients' existing workflows, and at EMSPakistan IT (Private) Limited, leads research and development across AI Systems, SEO, AI Development, AI Security, and GRC.
+Aman Aslam is an Applied Scientist (SEO & AI Systems), Research Scholar, Information Security Professional and Full-Stack Software Developer who designs and builds secure, production-ready software—including AFIS-Lite—for organizations that need more than off-the-shelf products, develops generative AI models and integrates them into clients' existing workflows, and at EMSPakistan IT (Private) Limited, leads research and development across AI Systems, SEO, AI Development, AI Security, and GRC. Aman Aslam is also a Certified Peer Reviewer.
 
 His work combines applied research with practical, real-world delivery — building AI-integrated software, driving measurable SEO growth through his own "30-Days Instant Ranking SEO Framework," and implementing enterprise-grade Information Security, GRC, and AI Security programs — bridging academic research and industry application across every domain he works in.
 
@@ -91,13 +91,13 @@ Designed to demonstrate real-world capabilities for:
 
 - 🌎 [Website](https://amanaslam.com)
 - 📧 Email: [Mail](mailto:mail@amanaslam.com) | [CEO](mailto:ceo@emspakistan.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/amanaslam2015/)
+- 💼 [Aman Aslam - LinkedIn Profilr](https://www.linkedin.com/in/amanaslam2015/)
 - 🧪 [ORCID](https://orcid.org/0009-0009-3872-1747)
-- 📚 [Google Scholar](https://scholar.google.com/citations?user=A3MZedMAAAAJ&hl=en)
-- 🔬 [ResearchGate](https://www.researchgate.net/profile/Aman-Aslam-4)
-- 📦 [Zenodo](https://doi.org/10.5281/zenodo.15734918)
-- 🌐 [Web of Science](https://www.webofscience.com/wos/author/record/NOF-6552-2025?state=%7B%7D)
-- 🏅 [Indexed as Scientist](https://www.adscientificindex.com/scientist/aman-aslam/6348416)
+- 📚 [Aman Aslam - Google Scholar Profile](https://scholar.google.com/citations?user=A3MZedMAAAAJ)
+- 🔬 [Aman Aslam - ResearchGate Publications](https://www.researchgate.net/profile/Aman-Aslam-4)
+- 📦 [30 Days Instant Ranking SEO Framework - Zenodo Repository](https://doi.org/10.5281/zenodo.15734918)
+- 🌐 [Aman Aslam - Web of Science Researcher Profile](https://www.webofscience.com/wos/author/record/NOF-6552-2025?state=%7B%7D)
+- 🏅 [Aman Aslam - AD Scientific Index Ranking as Scientist (ID: 6348416)](https://www.adscientificindex.com/scientist/aman-aslam/6348416)
 
 ---
 
