@@ -24,6 +24,10 @@ His work combines applied research with practical, real-world delivery — build
 
 🚀 **Key Achievements**
 
+- 🤖 **Developer of [AmanAI — The Future of Robotics (UADHRS)](https://amanaslam.com/amanai/)** — An advanced autonomous intelligence R&D initiative pursuing Artificial General Intelligence (AGI), Artificial Superintelligence (ASI), digital human replacement, and future humanoid robotics.
+- 🏥 **Developer of [AI-Powered HMIS](https://amanaslam.com/hmis/)** — An intelligent Hospital Management Information System integrating electronic health records, healthcare automation, biometric identification, and secure health data exchange.
+- 🛡️ **Developer of AI Bug Hunter** — An authorization-first autonomous vulnerability research platform for intelligent security assessment, vulnerability identification, and governed cybersecurity operations.
+- 🎓 **Developer of Student Health Records (K-20)** — A digital student healthcare management system encompassing medical records, emergency QR access, multi-branch management, and secure health information management.
 - 🔐 Creator of a complete ISO 27001:2022 ISMS + AI Security GRC Portfolio (practical implementation) 
 - 🔐 Developer of **AFIS-Lite** — a fingerprint matching, verification, and forensic case-documentation toolkit with multi-user RBAC and high-speed indexed search, bridging NIST NBIS and full-scale AFIS systems
 - 📊 Patent Holder and Creator of the **30-Day Instant Ranking SEO Framework**
